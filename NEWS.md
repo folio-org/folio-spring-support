@@ -1,3 +1,6 @@
+## 10.0.4 2026-11-30
+* [FOLSPRINGS-249](https://folio-org.atlassian.net/browse/FOLSPRINGS-249) Bump postgresql from 42.7.14 to 42.7.15 fixing vulns
+
 ## 10.0.3 2026-11-26
 * [FOLSPRINGS-248](https://folio-org.atlassian.net/browse/FOLSPRINGS-248) Bump Spring Boot from 4.1.2 to 4.1.3 fixing vulns
 

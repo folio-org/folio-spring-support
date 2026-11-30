@@ -25,8 +25,22 @@
     <!-- Must be a literal: ${project.version} would resolve to the consuming module's version. Bump on release. -->
     <folio-spring-support.version>10.0.4-SNAPSHOT</folio-spring-support.version>
 
-    <!-- Overrides of the versions managed by spring-boot-dependencies -->
+    <!-- Overrides of the versions managed by spring-boot-dependencies
+      https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.1.0/spring-boot-dependencies-4.1.0.pom
+    -->
+
+    <!--
+      Latest liquibase versions have a different license that is not open source software (OSS):
+      https://www.liquibase.com/blog/liquibase-community-for-the-future-fsl
+      Keep at latest Apache-2.0 licensed version to comply with FOLIO's licensing requirements:
+      https://github.com/folio-org/tech-council/blob/master/MODULE_ACCEPTANCE_CRITERIA.MD
+    -->
     <liquibase.version>4.33.0</liquibase.version>
+
+    <!-- security fixes: https://jdbc.postgresql.org/changelogs/2026-11-23-42.7.15-release/
+      Remove this entry after upgrading to Spring Boot 4.1.4 that ships with postgesql 42.7.15!
+    -->
+    <postgresql.version>42.7.15</postgresql.version>
   </properties>
 
   <dependencyManagement>
